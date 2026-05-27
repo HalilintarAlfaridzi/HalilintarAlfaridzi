@@ -1,16 +1,54 @@
-## Hi there 👋
+# Hey, I'm Lintar 👋
 
-<!--
-**HalilintarAlfaridzi/HalilintarAlfaridzi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Web Developer • UI Enthusiast • Future AI Engineer
 
-Here are some ideas to get you started:
+I build modern, responsive, and visually engaging web experiences using modern frontend technologies.  
+Currently exploring fullstack development, UI/UX systems, and artificial intelligence.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 Tech Stack
+
+### Frontend
+- React.js
+- Tailwind CSS
+- JavaScript
+- HTML5
+- CSS3
+- Framer Motion
+
+### Backend & Database
+- Supabase
+- Firebase
+- Node.js (Learning)
+
+### Tools & Workflow
+- Git & GitHub
+- Figma
+- VS Code or ZED
+- Vite
+- Antigravity
+
+---
+
+## 📌 Current Focus
+
+- Building modern portfolio-grade websites
+- Learning advanced React ecosystem
+- Improving UI/UX design thinking
+- Developing real-world projects
+
+---
+
+---
+
+## 🌐 Connect With Me
+
+- Instagram: @alfaridzilintar
+- GitHub: https://github.com/halilintaralfaridzi
+
+---
+
+## ✨ Personal Motto
+
+> “Build skills. Build systems. Build the future.”
