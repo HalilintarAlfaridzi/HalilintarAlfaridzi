@@ -44,7 +44,7 @@ Currently exploring fullstack development, UI/UX systems, and artificial intelli
 
 ## 🌐 Connect With Me
 
-- Instagram: @alfaridzilintar
+- Instagram: @halilintaralfaridzi
 - GitHub: https://github.com/halilintaralfaridzi
 
 ---
